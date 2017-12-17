@@ -1,2 +1,2 @@
 Welcome to the commission-sales wiki!
-Look for help in developing code.
+Looking for help in developing code.
